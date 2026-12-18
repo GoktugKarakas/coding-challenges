@@ -1,9 +1,13 @@
+/// <reference path="../types/global.d.ts" />
+// @ts-check
+
 function setup() {
   createCanvas(800, 600);
 }
 
 function draw() {
-  background(0);
+  background(10);
 
-  // TODO: implement 
+  circle(200, 200, 10);
+  // TODO: implement
 }
