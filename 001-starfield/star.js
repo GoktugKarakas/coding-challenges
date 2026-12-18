@@ -28,14 +28,14 @@ class Star {
     fill(255);
     noStroke();
 
-    const sx = map(this.x / this.depth, 0, 1, 0, width);
-    const sy = map(this.y / this.depth, 0, 1, 0, height);
+    const sx = (this.x / this.depth) * width;
+    const sy = (this.y / this.depth) * height;
     const scale = map(this.depth, 0, width, 2.3, 0.1);
     const baseSize = this.size * scale;
     ellipse(sx, sy, baseSize, baseSize);
 
-    const px = map(this.x / this.pDepth, 0, 1, 0, width);
-    const py = map(this.y / this.pDepth, 0, 1, 0, height);
+    const px = (this.x / this.pDepth) * width;
+    const py = (this.y / this.pDepth) * height;
     stroke(255);
     line(px, py, sx, sy);
   }
