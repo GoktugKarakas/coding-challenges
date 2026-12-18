@@ -10,11 +10,13 @@ class Star {
   }
 
   update(renderSpeed) {
-    this.z = this.z - renderSpeed;
+    this.pz = this.z;
+    this.z -= renderSpeed;
 
-    const z = this.z;
-    if (z < 1) {
+    if (this.z < 1) {
       this.z = width;
+      this.pz = this.z;
+
       this.x = random(-width, width);
       this.y = random(-height, height);
     }
