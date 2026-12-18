@@ -1,0 +1,28 @@
+:root {
+  color-scheme: light dark;
+}
+
+body {
+  font:
+    1rem/1.5 system-ui,
+    sans-serif;
+  margin: 1.5rem;
+}
+
+canvas {
+  display: block;
+  max-width: 100%;
+  height: auto !important;
+}
+
+#container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+#container input[type="range"] {
+  width: 100%;
+  max-width: 400px;
+}
